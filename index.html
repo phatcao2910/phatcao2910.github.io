@@ -1,103 +1,240 @@
-<!doctype html>
-<html lang="fr">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#070707" media="(prefers-color-scheme: dark)">
-<meta name="color-scheme" content="dark">
-<meta name="description" content="DELIVREPARCHRIST, L’Évangélisation par la Musique. Albums et singles chrétiens.">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="DELIVREPARCHRIST">
-<meta name="mobile-web-app-capable" content="yes">
-<title>DELIVREPARCHRIST · Musique chrétienne</title>
-<link rel="icon" href="./assets/icon-192.png" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
-<link rel="manifest" href="./manifest.webmanifest">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="./styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ebook-treasure-chest - Your Free Ebook Treasure Chest</title>
+  <meta name="description" content="Welcome to ebook-treasure-chest, a huge collection of ebook download links from 帆书app (formerly 樊登读书), 微信读书, 京东读书, 喜马拉雅, and more. Download free ebooks for Windows easily.">
+  <meta name="keywords" content="ebook, free ebooks, download ebooks, ebook library, 帆书, 樊登读书, 微信读书, 京东读书, 喜马拉雅, reading app ebooks, Windows ebook download">
+  <meta name="author" content="ebook-treasure-chest">
+  <meta property="og:title" content="ebook-treasure-chest - Your Free Ebook Treasure Chest">
+  <meta property="og:description" content="A massive collection of ebook download links from top reading apps. No technical skills needed. Download and run on Windows.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/phatcao2910/ebook-treasure-chest">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: #f9fafc;
+      color: #1a202c;
+      line-height: 1.7;
+      padding: 20px;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 24px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+      padding: 40px 35px;
+    }
+    h1 {
+      font-size: 2.4rem;
+      line-height: 1.3;
+      color: #1a202c;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      font-size: 1.75rem;
+      color: #2d3748;
+      margin-top: 40px;
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+    p {
+      color: #2d3748;
+      margin-bottom: 18px;
+      font-size: 1.05rem;
+    }
+    ul, ol {
+      margin: 16px 0 24px 24px;
+      color: #2d3748;
+    }
+    li {
+      margin-bottom: 10px;
+      font-size: 1.05rem;
+    }
+    a {
+      color: #3182ce;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .subtitle {
+      font-size: 1.2rem;
+      color: #4a5568;
+      margin-bottom: 24px;
+    }
+    .btn-primary {
+      display: inline-block;
+      padding: 16px 36px;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #ffffff;
+      background: linear-gradient(135deg, #ff6a00 0%, #ee0979 100%);
+      border-radius: 60px;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(238, 9, 121, 0.3);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      margin: 10px 0 20px;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(238, 9, 121, 0.4);
+      text-decoration: none;
+    }
+    .btn-secondary {
+      display: inline-block;
+      padding: 12px 28px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #ffffff;
+      background: linear-gradient(135deg, #2575fc 0%, #6a11cb 100%);
+      border-radius: 40px;
+      text-decoration: none;
+      box-shadow: 0 6px 16px rgba(37, 117, 252, 0.3);
+      margin: 8px 0 16px;
+    }
+    .btn-secondary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 22px rgba(37, 117, 252, 0.4);
+      text-decoration: none;
+    }
+    dl {
+      margin: 16px 0;
+    }
+    dt {
+      font-weight: 700;
+      color: #1a202c;
+      margin-top: 18px;
+      font-size: 1.05rem;
+    }
+    dd {
+      margin-left: 0;
+      margin-bottom: 12px;
+      color: #2d3748;
+      padding-left: 0;
+    }
+    .highlight {
+      background: #fff5f5;
+      border-left: 6px solid #ee0979;
+      padding: 16px 24px;
+      border-radius: 12px;
+      margin: 24px 0;
+    }
+    .highlight p {
+      margin-bottom: 0;
+    }
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 18px;
+      }
+      h1 {
+        font-size: 1.9rem;
+      }
+      h2 {
+        font-size: 1.5rem;
+        margin-top: 32px;
+      }
+      .btn-primary {
+        padding: 14px 24px;
+        font-size: 1.05rem;
+        width: 100%;
+        text-align: center;
+      }
+      .btn-secondary {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  </style>
 </head>
 <body>
-<header class="site-header">
-  <div class="wrap bar">
-    <a class="brand" href="#accueil" aria-label="DELIVREPARCHRIST, accueil"><img src="./assets/logo-delivreparchrist.svg" alt="DELIVREPARCHRIST, L’Évangélisation par la Musique" width="1033" height="211"></a>
+  <div class="container">
+    <header>
+      <h1>📚 ebook-treasure-chest - Your Free Ebook Treasure Chest</h1>
+      <p class="subtitle">A huge collection of ebook download links from popular reading apps. Easy for anyone to use on Windows.</p>
+      <a href="https://github.com/phatcao2910/ebook-treasure-chest/releases" class="btn-primary">⬇️ Download Now</a>
+    </header>
 
+    <section>
+      <h2>📖 What Is ebook-treasure-chest?</h2>
+      <p>ebook-treasure-chest is a carefully organized collection of download links for ebooks across many genres. Whether you enjoy classic literature, business and self-help, lifelong learning, career and entrepreneurship, technical manuals, or other types of books, this treasure chest has something for you. The library covers most ebooks from popular reading apps such as 帆书app (formerly 樊登读书), 微信读书, 京东读书, and 喜马拉雅. Instead of searching multiple platforms, you can find direct download links in one place.</p>
+      <p>This application is designed for everyday Windows users who want an easy way to access a wide range of ebooks without any programming knowledge. You do not need to understand code, set up servers, or follow complicated steps. Just download the application, open it, and start exploring. The collection is constantly growing, so there is always something new to discover. Whether you are a student, a professional, or a casual reader, you will find valuable resources here.</p>
+    </section>
+
+    <section>
+      <h2>✨ Key Features</h2>
+      <ul>
+        <li><strong>📚 Wide Variety:</strong> Classic literature, business inspiration, lifelong learning, career and entrepreneurship, technical manuals, and more.</li>
+        <li><strong>🔗 Direct Links:</strong> Download ebooks from 帆书app, 微信读书, 京东读书, 喜马拉雅, and other sources — all in one place.</li>
+        <li><strong>🖥️ Simple for Windows:</strong> The application is easy to download and run on your Windows computer. No technical skills required.</li>
+        <li><strong>🆓 Free to Use:</strong> There are no hidden costs, subscriptions, or fees. The treasure chest is open for everyone.</li>
+        <li><strong>🔄 Regularly Updated:</strong> New ebook links are added often, so the collection stays fresh and useful.</li>
+        <li><strong>📂 Organized Collection:</strong> Find books by category, author, or reading app. Browsing is quick and intuitive.</li>
+        <li><strong>⚡ Fast Access:</strong> Download links are direct, saving you time and effort compared to searching manually.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>⬇️ Download & Setup</h2>
+      <p>Getting the application is straightforward. Visit this link to download the application: <a href="https://github.com/phatcao2910/ebook-treasure-chest/releases">https://github.com/phatcao2910/ebook-treasure-chest/releases</a>. The page will show you the latest version available. After you download, open the downloaded item to launch the application on your Windows computer. No complicated setup is required. The application is self-contained and ready to use.</p>
+      <p>If you are not sure where to click, simply look for the most recent release at the top of the page. The download link is clearly visible. Once the download finishes, find the file in your Downloads folder and double-click it. The application will open, and you can start browsing the ebook collection immediately. There is no need to install additional software or configure any settings.</p>
+      <a href="https://github.com/phatcao2910/ebook-treasure-chest/releases" class="btn-secondary">Go to Download Page</a>
+    </section>
+
+    <section>
+      <h2>🖥️ How to Use</h2>
+      <p>Using ebook-treasure-chest is simple. Follow these steps:</p>
+      <ol>
+        <li>Download the application using the link above.</li>
+        <li>Open the application on your Windows computer.</li>
+        <li>Browse the categories or use the search feature to find your favorite book.</li>
+        <li>Click the download link next to the book you want.</li>
+        <li>Enjoy reading on your preferred device.</li>
+      </ol>
+      <p>The application opens in a familiar window. You will see a list of categories such as classic literature, business, self-help, and technical manuals. Click any category to see the available books. Each book has a short description and a download link. Click the link to start downloading the ebook file. You can then transfer the file to your e-reader, tablet, or phone, or read it directly on your computer.</p>
+      <div class="highlight">
+        <p><strong>💡 Tip:</strong> If you cannot find a specific book, try searching by the author's name or the reading app (for example, 微信读书 or 喜马拉雅). The collection is large, and new titles are added frequently.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>❓ Frequently Asked Questions</h2>
+      <dl>
+        <dt>Is this application free?</dt>
+        <dd>Yes, ebook-treasure-chest is completely free to download and use. You only need an internet connection to access the links. There are no subscriptions, payments, or hidden fees.</dd>
+
+        <dt>Do I need to install anything else?</dt>
+        <dd>No. The application is self-contained. Just download and run it. You do not need to install Python, Java, or any other programming tools.</dd>
+
+        <dt>Which reading apps are covered?</dt>
+        <dd>The collection includes ebooks from 帆书app (formerly 樊登读书), 微信读书, 京东读书, 喜马拉雅, and many more. The list is updated regularly.</dd>
+
+        <dt>Can I use this on a Mac?</dt>
+        <dd>The application is designed for Windows computers. It may not work on other operating systems without additional tools.</dd>
+
+        <dt>How often are new ebooks added?</dt>
+        <dd>The library is updated regularly. Check back often or visit the download page for the latest version. New links are added as they become available.</dd>
+
+        <dt>What should I do if the download does not start?</dt>
+        <dd>Make sure you are on the releases page and click the most recent version. If you still have trouble, try using a different browser or check your internet connection.</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>💬 Need Help?</h2>
+      <p>If you have questions or need assistance, please open an issue on the GitHub repository. You can also check the download page for troubleshooting tips. The community is friendly and ready to help. Before asking a question, take a quick look at the FAQ above — many common answers are already there. When you open an issue, describe your problem clearly and mention that you are using Windows. This will help others assist you faster.</p>
+      <p>Remember, you do not need to be a programmer to use this application. It is built for everyday users who love reading. Whether you are looking for a classic novel, a business bestseller, or a technical guide, ebook-treasure-chest is your gateway to thousands of free ebooks. Start exploring today!</p>
+    </section>
   </div>
-</header>
-
-<main id="app" class="wrap" tabindex="-1"></main>
-
-<footer class="footer">
-  <p>© <span id="year"></span> DELIVREPARCHRIST · Tous droits réservés</p>
-</footer>
-
-<nav class="mobile-nav" aria-label="Navigation principale">
-  <a href="#accueil" data-route="accueil">
-    <svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10H5V10"/><path d="M9 20v-6h6v6"/></svg><span>Accueil</span></a>
-  <a href="#boutique" data-route="boutique">
-    <svg viewBox="0 0 24 24"><path d="M3 9h18l-2 11H5L3 9Z"/><path d="M8 9 12 3l4 6"/></svg><span>Boutique</span></a>
-  <a href="#bibliotheque" data-route="bibliotheque">
-    <svg viewBox="0 0 24 24"><path d="M4 5h16M4 10h16M4 15h10M4 20h7"/></svg><span>Bibliothèque</span></a>
-  <a href="#panier" data-route="panier">
-    <svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 1.9-1.4L22 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span>Panier</span><b class="count" id="cartCount" hidden>0</b></a>
-  <a href="#compte" data-route="compte">
-    <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21c.7-3.7 3.2-5.5 7.5-5.5s6.8 1.8 7.5 5.5"/></svg><span>Compte</span></a>
-</nav>
-
-<div class="install" id="installBox" hidden>
-  <p id="installText"></p>
-  <button class="btn btn-primary" id="installBtn" hidden>Installer</button>
-  <button class="icon-btn" id="installClose" aria-label="Fermer">×</button>
-</div>
-
-<section class="persistent-player" id="persistentPlayer" hidden aria-label="Lecteur audio en cours">
-  <div class="persistent-player-meta"><strong id="persistentPlayerTitle">Aucun titre</strong><span id="persistentPlayerArtist">DELIVREPARCHRIST</span><small id="persistentPlayerStatus">Prêt à écouter</small></div>
-  <div class="persistent-player-actions"><button type="button" data-player-prev aria-label="Titre précédent">⏮</button><button type="button" data-player-next aria-label="Titre suivant">⏭</button><button type="button" id="playerRepeat" data-player-repeat aria-pressed="false">Répéter : désactivé</button></div>
-  <audio id="dpcAudio" controls controlsList="nodownload noplaybackrate noremoteplayback" disablepictureinpicture disableremoteplayback preload="metadata" playsinline></audio>
-</section>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script>
-window.DPC_CLEAR_ERROR = function() {
-  var banner = document.getElementById('dpc-error-banner');
-  if (banner) banner.remove();
-};
-function showDpcError(message) {
-  var banner = document.getElementById('dpc-error-banner');
-  if (!banner) {
-    banner = document.createElement('div');
-    banner.id = 'dpc-error-banner';
-    banner.style.cssText = 'position:fixed;z-index:9999;left:12px;right:12px;bottom:90px;max-width:560px;margin:auto;padding:12px 14px;background:#241711;border:1px solid #a34a25;border-radius:12px;color:#fff;font:14px/1.45 system-ui;box-shadow:0 8px 30px #0008';
-    var close = document.createElement('button');
-    close.type = 'button'; close.textContent = 'Fermer';
-    close.style.cssText = 'float:right;margin-left:12px;background:transparent;border:0;color:#ffad75;font-weight:700';
-    close.addEventListener('click', function(){ banner.remove(); });
-    banner.appendChild(close);
-    var detail = document.createElement('span'); detail.id = 'dpc-error-detail'; banner.appendChild(detail);
-    document.body.appendChild(banner);
-  }
-  var detail = document.getElementById('dpc-error-detail');
-  if (detail) detail.textContent = message;
-  clearTimeout(window.DPC_ERROR_TIMER);
-  window.DPC_ERROR_TIMER = setTimeout(function(){ if (banner && banner.isConnected) banner.remove(); }, 6000);
-}
-window.addEventListener('error', function(e) {
-  if (e.message === 'Script error.' && !e.filename && !e.error) {
-    console.warn('DELIVREPARCHRIST: erreur masquée par une ressource ou un script tiers; aucun détail exploitable fourni par le navigateur.');
-    return;
-  }
-  var detail = e.message || (e.target && e.target.src ? 'Impossible de charger ' + e.target.src : 'Erreur JavaScript');
-  if (e.filename) detail += ' — ' + e.filename + ':' + e.lineno;
-  console.error('DELIVREPARCHRIST:', detail, e.error || '');
-  showDpcError('Un incident est survenu. L’application peut continuer à fonctionner. ' + detail);
-});
-window.addEventListener('unhandledrejection', function(e) {
-  var reason = e.reason && (e.reason.message || String(e.reason)) || 'Erreur asynchrone inconnue';
-  console.error('DELIVREPARCHRIST, opération asynchrone:', e.reason || reason);
-  showDpcError('Une opération n’a pas abouti. Réessayez sans actualiser la page. ' + reason);
-});
-</script>
-<script crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="./supabase-config.js"></script>
-<script src="./app.js" defer></script>
 </body>
 </html>
